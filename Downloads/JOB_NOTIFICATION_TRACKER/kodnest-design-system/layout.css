@@ -1,0 +1,111 @@
+/**
+ * KodNest Premium Build System — Global Layout
+ * [Top Bar] → [Context Header] → [Workspace + Panel] → [Proof Footer]
+ */
+
+/* ——— Page shell ——— */
+.kn-page {
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+/* ——— Top Bar ——— */
+.kn-topbar {
+  height: var(--kn-topbar-height);
+  padding: 0 var(--kn-space-4);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  border-bottom: 1px solid var(--kn-color-border);
+  background: var(--kn-color-bg);
+  flex-shrink: 0;
+}
+
+.kn-topbar__project {
+  font-family: var(--kn-font-sans);
+  font-weight: 600;
+  font-size: var(--kn-text-body-size);
+  color: var(--kn-color-text);
+}
+
+.kn-topbar__progress {
+  font-family: var(--kn-font-sans);
+  font-size: var(--kn-text-small-size);
+  color: var(--kn-color-muted);
+}
+
+.kn-topbar__status {
+  /* Badge lives in components.css */
+}
+
+/* ——— Context Header ——— */
+.kn-context-header {
+  padding: var(--kn-space-4) var(--kn-space-4) var(--kn-space-3);
+  border-bottom: 1px solid var(--kn-color-border);
+  flex-shrink: 0;
+}
+
+.kn-context-header__headline {
+  font-family: var(--kn-font-serif);
+  font-size: var(--kn-text-heading-size);
+  font-weight: var(--kn-text-heading-weight);
+  line-height: var(--kn-text-heading-line);
+  letter-spacing: var(--kn-text-heading-spacing);
+  margin: 0 0 var(--kn-space-1) 0;
+  color: var(--kn-color-text);
+}
+
+.kn-context-header__subtext {
+  font-family: var(--kn-font-sans);
+  font-size: var(--kn-text-body-size);
+  color: var(--kn-color-muted);
+  margin: 0;
+  max-width: var(--kn-text-body-max-width);
+}
+
+/* ——— Main content: Workspace + Panel ——— */
+.kn-main {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+}
+
+.kn-workspace {
+  flex: 0 0 calc(var(--kn-workspace-ratio) * 100%);
+  padding: var(--kn-space-4);
+  overflow: auto;
+}
+
+.kn-panel {
+  flex: 0 0 calc(var(--kn-panel-ratio) * 100%);
+  padding: var(--kn-space-4);
+  border-left: 1px solid var(--kn-color-border);
+  background: var(--kn-color-bg);
+  overflow: auto;
+}
+
+/* ——— Proof Footer (persistent) ——— */
+.kn-proof-footer {
+  height: var(--kn-footer-height);
+  padding: 0 var(--kn-space-4);
+  display: flex;
+  align-items: center;
+  gap: var(--kn-space-4);
+  border-top: 1px solid var(--kn-color-border);
+  background: var(--kn-color-bg);
+  flex-shrink: 0;
+}
+
+.kn-proof-footer__label {
+  font-size: var(--kn-text-small-size);
+  color: var(--kn-color-muted);
+  margin-right: var(--kn-space-2);
+}
+
+.kn-proof-footer__items {
+  display: flex;
+  align-items: center;
+  gap: var(--kn-space-3);
+  flex-wrap: wrap;
+}

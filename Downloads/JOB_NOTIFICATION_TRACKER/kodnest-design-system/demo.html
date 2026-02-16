@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>KodNest Premium Build System — Demo</title>
+  <link rel="stylesheet" href="index.css" />
+</head>
+<body>
+  <div class="kn-page">
+    <!-- Top Bar -->
+    <header class="kn-topbar">
+      <span class="kn-topbar__project">Project Alpha</span>
+      <span class="kn-topbar__progress">Step 2 / 5</span>
+      <span class="kn-topbar__status">
+        <span class="kn-badge kn-badge--progress">In Progress</span>
+      </span>
+    </header>
+
+    <!-- Context Header -->
+    <section class="kn-context-header">
+      <h1 class="kn-context-header__headline">Define the scope</h1>
+      <p class="kn-context-header__subtext">Specify what you want to build so we can generate the right prompts.</p>
+    </section>
+
+    <!-- Main: Workspace + Panel -->
+    <main class="kn-main">
+      <div class="kn-workspace">
+        <div class="kn-card">
+          <h2 class="kn-card__title">Primary workspace</h2>
+          <p class="kn-prose">Main product interaction lives here. Clean cards, predictable components, no crowding.</p>
+        </div>
+      </div>
+
+      <aside class="kn-panel">
+        <p class="kn-panel__explanation">Short step explanation. One or two sentences so the user knows what to do.</p>
+        <div class="kn-prompt-box">
+          <code>Copyable prompt or snippet appears here.</code>
+          <div class="kn-prompt-box__actions">
+            <button type="button" class="kn-btn kn-btn--primary kn-btn--small">Copy</button>
+            <button type="button" class="kn-btn kn-btn--secondary kn-btn--small">Build in Lovable</button>
+            <button type="button" class="kn-btn kn-btn--secondary kn-btn--small">It Worked</button>
+            <button type="button" class="kn-btn kn-btn--secondary kn-btn--small">Error</button>
+            <button type="button" class="kn-btn kn-btn--secondary kn-btn--small">Add Screenshot</button>
+          </div>
+        </div>
+      </aside>
+    </main>
+
+    <!-- Proof Footer -->
+    <footer class="kn-proof-footer">
+      <span class="kn-proof-footer__label">Proof</span>
+      <div class="kn-proof-footer__items">
+        <label class="kn-proof-item">
+          <input type="checkbox" aria-label="UI Built" />
+          <span>UI Built</span>
+        </label>
+        <label class="kn-proof-item">
+          <input type="checkbox" aria-label="Logic Working" />
+          <span>Logic Working</span>
+        </label>
+        <label class="kn-proof-item">
+          <input type="checkbox" aria-label="Test Passed" />
+          <span>Test Passed</span>
+        </label>
+        <label class="kn-proof-item">
+          <input type="checkbox" aria-label="Deployed" />
+          <span>Deployed</span>
+        </label>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>

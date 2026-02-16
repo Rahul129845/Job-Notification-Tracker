@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Job Notification Tracker</title>
+  <link rel="stylesheet" href="kodnest-design-system/index.css" />
+  <link rel="stylesheet" href="css/app.css" />
+</head>
+<body>
+  <header class="app-topbar" role="banner">
+    <a href="#/" class="app-topbar__brand">Job Notification Tracker</a>
+    <button type="button" class="app-topbar__hamburger" aria-label="Open menu" aria-expanded="false">
+      <span class="app-topbar__hamburger-line"></span>
+      <span class="app-topbar__hamburger-line"></span>
+      <span class="app-topbar__hamburger-line"></span>
+    </button>
+    <nav class="app-nav" aria-label="Main">
+      <a href="#/dashboard" class="app-nav__link" data-route="dashboard">Dashboard</a>
+      <a href="#/saved" class="app-nav__link" data-route="saved">Saved</a>
+      <a href="#/digest" class="app-nav__link" data-route="digest">Digest</a>
+      <a href="#/settings" class="app-nav__link" data-route="settings">Settings</a>
+      <a href="#/jt/proof" class="app-nav__link" data-route="jt/proof">Proof</a>
+      <a href="#/jt/07-test" class="app-nav__link" data-route="jt/07-test">Test</a>
+      <a href="#/jt/08-ship" class="app-nav__link" data-route="jt/08-ship">Ship</a>
+    </nav>
+  </header>
+
+  <main id="app-main" class="app-main" role="main">
+    <!-- Placeholder content rendered by JS -->
+  </main>
+
+  <div id="app-toast" class="app-toast" role="status" aria-live="polite"></div>
+
+  <div id="app-modal" class="app-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden>
+    <div class="app-modal__backdrop"></div>
+    <div class="app-modal__panel">
+      <div class="app-modal__header">
+        <h2 id="modal-title" class="app-modal__title"></h2>
+        <button type="button" class="app-modal__close" aria-label="Close">×</button>
+      </div>
+      <div class="app-modal__body"></div>
+    </div>
+  </div>
+
+  <script src="js/data/jobs.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,53 @@
+/**
+ * KodNest Premium Build System — Design Tokens
+ * Calm, intentional, coherent. No gradients, glassmorphism, or neon.
+ */
+
+:root {
+  /* ——— Color system (max 4 in use) ——— */
+  --kn-color-bg: #F7F6F3;
+  --kn-color-text: #111111;
+  --kn-color-accent: #8B0000;
+  --kn-color-success: #4A5D4A;
+  --kn-color-warning: #8B6914;
+  /* Borders and secondary text from same palette (no 5th color) */
+  --kn-color-border: #E0DED9;
+  --kn-color-muted: #6B6B6B;
+
+  /* ——— Typography ——— */
+  --kn-font-serif: "Libre Baskerville", "Georgia", serif;
+  --kn-font-sans: "Source Sans 3", "Segoe UI", system-ui, sans-serif;
+
+  --kn-text-heading-size: 2.25rem;
+  --kn-text-heading-weight: 600;
+  --kn-text-heading-line: 1.25;
+  --kn-text-heading-spacing: 0.02em;
+
+  --kn-text-body-size: 1.0625rem;
+  --kn-text-body-size-large: 1.125rem;
+  --kn-text-body-line: 1.65;
+  --kn-text-body-max-width: 720px;
+
+  --kn-text-small-size: 0.875rem;
+  --kn-text-small-line: 1.5;
+
+  /* ——— Spacing scale (only these values) ——— */
+  --kn-space-1: 8px;
+  --kn-space-2: 16px;
+  --kn-space-3: 24px;
+  --kn-space-4: 40px;
+  --kn-space-5: 64px;
+
+  /* ——— Border radius (consistent) ——— */
+  --kn-radius: 6px;
+
+  /* ——— Transitions ——— */
+  --kn-duration: 180ms;
+  --kn-ease: ease-in-out;
+
+  /* ——— Layout ——— */
+  --kn-workspace-ratio: 0.7;
+  --kn-panel-ratio: 0.3;
+  --kn-topbar-height: 56px;
+  --kn-footer-height: 80px;
+}
